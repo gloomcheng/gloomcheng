@@ -6,6 +6,26 @@ My work focuses on healthcare interoperability standards (**SMART on FHIR**), do
 
 ---
 
+### Selected Results
+
+- **Hospital booking moved online.** At Kaohsiung Municipal Ta-Tung Hospital's health checkup centre, about 80% of bookings now happen online and phone staffing went from three people to one, as [reported by Watch Magazine](https://weemed.ai/news/watch-magazine-276-weiren-hospital-digitalization-2026/) (2026, in Chinese). The work later extended to three more hospitals.
+- **SMART on FHIR in use.** Hi-Care was selected for Taiwan's first [50 Outstanding SMART Apps](https://weemed.ai/zh/news/hi-care-smart-fhir-award-2026/) (2026, in Chinese).
+- **Messy spreadsheets into clean records.** [Intake AI](https://weemed.ai/en/platform/intake-ai/) reads the Excel sheets nurses already keep. In six real sheets, 1,088 items were checked cell by cell and 9 were stored in the wrong field.
+- **Clinical AI that runs on site.** [IlhaOCR](https://huggingface.co/weemed/IlhaOCR) reads Taiwanese medical documents on an ordinary CPU, with no cloud call, and scores how likely each line is to be correct. [IlhaEmbed](https://huggingface.co/weemed/IlhaEmbed) understands Taiwanese clinical shorthand. Both are open under Apache-2.0.
+
+### Work With Me
+
+I take on projects, consulting, teaching and talks in these areas:
+
+- Healthcare systems: SMART on FHIR integration, checkup and booking workflows, community and workplace health
+- Private AI: document reading, speech and search models that run on your own servers
+- Web platforms: architecture, Drupal, and rescuing systems that have become hard to change
+- Courses and workshops: web engineering, applied AI, and building software with AI agents
+
+Tell me about the problem you want solved: [LinkedIn](https://www.linkedin.com/in/gloomcheng/) or [gloomcheng@gmail.com](mailto:gloomcheng@gmail.com).
+
+---
+
 ### What I Work On
 
 - **[WeeMed AI](https://weemed.ai/)** — Founder & CEO. Healthcare-vertical systems (`Hi-Series`: Hi-Checkup, Hi-Care, Hi-Work, Hi-Hope, Hi-Mate) built on SMART on FHIR architecture and deployed across hospital systems and community clinics in Taiwan.
@@ -22,7 +42,7 @@ My work focuses on healthcare interoperability standards (**SMART on FHIR**), do
   - `Breeze-ASR-26`: Conversational and medical speech recognition models optimized for CTranslate2, GGML, and ONNX runtimes.
 - **Open Source Contributions & Tooling**
   - **[Drupal](https://www.drupal.org/u/gloomcheng)**: 16+ years contributing and maintaining open-source modules (*Address Field Taiwan*, *Every8d SMS*, *Editor.md*).
-  - **[RikaiDev](https://github.com/RikaiDev)**: Developer toolchain for focus and system reliability (`toki`, `kaido`, `mesen`, `cortex`).
+  - **[RikaiDev](https://github.com/RikaiDev)**: Open-source tools for developers and AI agents (`innen`, `yomi`, `toki`, `mesen`).
   - **[React Docs](https://github.com/gloomcheng/zh-hant.react.dev)**: Core contributor to the official Traditional Chinese localization of `react.dev`.
 
 ---
