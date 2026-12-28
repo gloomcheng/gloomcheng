@@ -52,12 +52,12 @@ Tell me about the problem you want solved: [LinkedIn](https://www.linkedin.com/i
 <!-- latest:start -->
 **Projects**
 
+- **[the-llm](https://github.com/gloomcheng/the-llm)**: THE LLM — 以第一手科學文獻為本的大語言模型與多模態里程碑解析，台灣學術版繁體中文 (2026-12-27)
+- **[115-backend](https://github.com/gloomcheng/115-backend)**: Backend web programming course with observable HTTP proofs and curated learning materials (2026-12-27)
+- **[MIG](https://github.com/RikaiDev/MIG)**: Mirror Interface Guidelines — design rules for interactive half-mirror ambient displays (2026-12-26)
 - **[yomi](https://github.com/RikaiDev/yomi)**: Personal LINE MCP server for Claude Desktop, Claude Code, and AI agents (2026-12-26)
 - **[innen](https://github.com/RikaiDev/innen)**: Deterministic, zero-daemon CLI knowledge engine for LLM agents (Karpathy LLM Wiki) (2026-12-23)
 - **[115-digital-illustration](https://github.com/gloomcheng/115-digital-illustration)**: 115 數位插畫與動態繪本創作課程網站 (2026-12-23)
-- **[115-backend](https://github.com/gloomcheng/115-backend)**: Backend web programming course with observable HTTP proofs and curated learning materials (2026-12-11)
-- **[sho](https://github.com/RikaiDev/sho)**: Pattern-based diagnosis (證/shō) for LLM systems — an Agent Skill (2026-11-13)
-- **[keiko](https://github.com/RikaiDev/keiko)**: Backend state harness for coding agents: map system boundaries, run authorized proofs, and return… (2026-10-25)
 
 **Models**
 
